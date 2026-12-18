@@ -1,0 +1,32 @@
+{
+  "sampling": "Uniform without replacement within each source month; before cleaning. Equal monthly sample sizes, not population weights.",
+  "sources": [
+    {
+      "month": "2024-01",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet",
+      "source_rows": 2964624,
+      "sample_rows": 20000,
+      "seed": 42,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510"
+    },
+    {
+      "month": "2024-02",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-02.parquet",
+      "source_rows": 3007526,
+      "sample_rows": 20000,
+      "seed": 43,
+      "sha256": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20"
+    },
+    {
+      "month": "2024-03",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-03.parquet",
+      "source_rows": 3582628,
+      "sample_rows": 20000,
+      "seed": 44,
+      "sha256": "2d4cdc8fb96726cdd3803b13b02d2e61e71d45720aff0ebc693a8bdd1f249823"
+    }
+  ],
+  "sample_sha256": "0fb9af729a74ac99e2d7de48e93ac6202b253772307418527a76bab4d0a65fe7",
+  "zone_lookup_sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+  "zone_lookup_url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"
+}
